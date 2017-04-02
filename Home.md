@@ -1,7 +1,7 @@
-#Inverted Index v0.1
+# Inverted Index v0.1
 April 02, 2017
 
-##Product Overview
+## Product Overview
 The world is full of text. Websites, eBooks, PDF files -- all are made up of text. As the text base of the world grows, it is only necessary that we grow with it. At Inverted Index Inc., we know one of the most important ways you interact with the text of the Internet and your computer in general is search, hence the Inverted Index v0.1 app.
 
 **First, the boring stuff**: An Inverted Index is an Index Data Structure storing a mapping from content to location (i.e. a mapping of words or numbers to it's location in a database file).
@@ -12,7 +12,7 @@ The Inverted Index app allows you to upload JSON files containing the documents 
 
 
 
-##How Does it  Work?
+## How Does it  Work?
 Click on the ‘Upload JSON’ button. Validation occurs for uploaded files. A valid JSON file is one with content whose structure is similar to this:
          [ {
     "title": "Alice in Wonderland",
