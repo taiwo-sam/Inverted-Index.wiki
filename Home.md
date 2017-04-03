@@ -38,7 +38,7 @@ The Inverted Index app allows you to upload JSON files containing the documents 
 ## Features
 
 In addition to the features mentioned above:
-* Once you’ve created a file’s index, you can visit the app again and not have to upload and create index for it again, unless its contents have changed. Indexed files are stored. You can easily select them from the dropdown labeled ‘Recently Indexed’.
+* Once you’ve created a file’s index, you can visit the app again and not have to upload and create index for it again, unless its contents have changed. Indexed files are stored. You can easily select them from the dropdown labeled ‘Recently Indexed’. You can also delete stored indices. Only a maximum of 15 indices can be displayed in ‘Recently Indexed’.
 
 * We have, implemented, live search. We know hitting a ‘search’ button each time you type a word is annoying. You’ll see the results of your search as you type.
 
