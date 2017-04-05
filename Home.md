@@ -14,7 +14,7 @@ The Inverted Index app allows you to upload JSON files containing the documents 
 
 ## How Does it  Work?
 * Click on the ‘Upload JSON’ button. Validation occurs for uploaded files. A valid JSON file is one with content whose structure is similar to this:
-         [ {
+         ```[ {
     "title": "Alice in Wonderland",
     "text": "Alice falls into a rabbit hole and enters a world full of imagination."
   },
@@ -25,7 +25,7 @@ The Inverted Index app allows you to upload JSON files containing the documents 
   {
     "title": "The Lord of the Rings: The Fellowship of the Ring.",
     "text": "An unusual alliance of man, elf, dwarf, wizard and hobbit seek to destroy a powerful ring."
-  }]
+  }]```
 
 **Please take note of the specified structure. Your JSON file has to have essentially the same structure as this (the title and text fields are important).** It is not scary, really. It is just some housekeeping on our side.
 
